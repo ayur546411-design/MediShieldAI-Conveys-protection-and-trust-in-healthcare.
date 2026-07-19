@@ -1,0 +1,97 @@
+Phase 1 ✅
+Collect Dataset
+
+↓
+
+Phase 2 ✅
+Preprocess Images
+
+↓
+
+Phase 3 ✅
+Build CNN/Transfer Learning Model
+
+↓
+
+Phase 4 ✅
+Train Model
+
+↓
+
+Phase 5 ✅
+Evaluate Accuracy
+
+↓
+
+Phase 6 ✅
+Save Model (.pth)
+
+↓
+
+Phase 7 ✅
+Create FastAPI Backend
+
+↓
+
+Phase 8 ✅
+Connect React Frontend
+
+↓
+
+Phase 9 ✅
+Deploy
+
+
+React Frontend
+       │
+       ▼
+FastAPI Backend
+       │
+ ┌─────┴──────────────┐
+ │                    │
+ ▼                    ▼
+PyTorch Model      EasyOCR
+ │                    │
+ └─────┬──────────────┘
+       ▼
+Prediction Result
+       ▼
+React UI
+
+Frontend: React + Tailwind CSS
+Backend: FastAPI
+ML: PyTorch
+OCR: EasyOCR
+Image Processing: OpenCV
+Database: MongoDB or PostgreSQL
+Authentication: JWT
+Deployment: Docker + Render/AWS/Azure
+
+
+                User
+                  │
+                  ▼
+          React Frontend
+                  │
+      Upload Medicine Image
+                  │
+                  ▼
+          FastAPI Backend
+                  │
+      ┌───────────┼────────────┐
+      │           │            │
+      ▼           ▼            ▼
+   OpenCV      EasyOCR     PyTorch Model
+(Image Prep) (Text Extract) (AI Prediction)
+      │           │            │
+      └───────────┼────────────┘
+                  ▼
+        Prediction Result
+                  │
+                  ▼
+             MongoDB
+      (Store Scan History)
+                  │
+                  ▼
+          React Displays
+        Genuine / Counterfeit
