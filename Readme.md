@@ -83,6 +83,26 @@ The system analyzes medicine packaging, extracts critical information such as br
 
 </td>
 </tr>
+
+<td align="center">
+
+### Output Preprocessing(ML Model 1 OpenCV)
+
+<img src="./backend/output_image/read_image_output.jpg" width="300">
+<img src="./backend/output_image/resized_output.jpg" width="300">
+
+
+</td>
+
+<td align="center">
+
+### Output OCR(ML Model 2 EasyOCR)
+
+<img src="./backend/sample_image/medicine_result.jpg" width="300">
+
+
+
+</td>
 </table>
 
 ---
