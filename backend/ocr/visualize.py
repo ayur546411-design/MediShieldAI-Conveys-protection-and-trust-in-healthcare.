@@ -36,3 +36,24 @@ def visualize_ocr_results(image_path, ocr_results, output_path=None):
         print(f"Saved visualized image to {output_path}")
     else:
         plt.show()
+
+if __name__ == "__main__":
+    import os
+    import sys
+    
+    # Add parent dir to path to import read_text
+    sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+    from ocr.read_text import read_text_from_image
+    
+    # Test with actual image data instead of dummy boxes
+    sample_image = r"c:\Users\hp\Desktop\MediShieldAI\backend\sample_image\medicine2.jpg"
+    
+    if os.path.exists(sample_image):
+        print(f"Running OCR to get actual bounding boxes from: {sample_image}")
+        actual_results = read_text_from_image(sample_image)
+        
+        output_path = r"c:\Users\hp\Desktop\MediShieldAI\backend\sample_image\visualize_test.jpg"
+        print(f"Drawing actual results and saving to {output_path}...")
+        visualize_ocr_results(sample_image, actual_results, output_path)
+    else:
+        print(f"Sample image {sample_image} not found for testing.")
